@@ -1368,7 +1368,7 @@
       {
         "id": 2,
         "text": "Nagranie instr",
-        "done": false
+        "done": true
       },
       {
         "id": 3,
