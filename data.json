@@ -1312,7 +1312,7 @@
     "priority": 2,
     "color": "blue",
     "status": "progress",
-    "collapsed": false,
+    "collapsed": true,
     "subtasks": [
       {
         "id": 0,
@@ -1332,7 +1332,7 @@
       {
         "id": 3,
         "text": "Nagranie wok",
-        "done": false
+        "done": true
       },
       {
         "id": 4,
