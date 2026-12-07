@@ -1389,7 +1389,7 @@
     "priority": 2,
     "color": "purple",
     "status": "todo",
-    "collapsed": true,
+    "collapsed": false,
     "subtasks": [
       {
         "id": 0,
